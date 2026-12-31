@@ -2,6 +2,8 @@
 
 A premium Daraz.pk-style ecommerce concept storefront, designed & built by **UM4R F4ROOQ** (Umar Farooq).
 
+![Daraz-Style Ecommerce Store screenshot](screenshot.svg)
+
 > **Independent concept demo — not affiliated with or endorsed by Daraz.** Checkout and payment are **simulated**: no real charges occur, no payment gateway is connected, and card or banking details are never transmitted or stored.
 
 ## Features
