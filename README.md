@@ -6,7 +6,7 @@ A premium Daraz.pk-style ecommerce concept storefront, designed & built by **UM4
 
 ## Features
 
-- Orange Daraz-style header with utility links, pill search (trending-search dropdown, focus glow) and cart badge; sticky glass shrink-on-scroll
+- Red glassmorphism theme — frosted-glass header/cards/drawers with backdrop blur over a deep red ambient background; Daraz-style header with utility links, pill search (trending-search dropdown, focus glow) and cart badge; sticky glass shrink-on-scroll
 - All 11 marketplace categories in a sidebar (wrapping chips on mobile)
 - Cinematic 3-slide hero sale carousel — Ken Burns imagery, animated headlines, autoplay progress bar
 - Service strip, popular-brands strip, app-download banner
