@@ -12,7 +12,7 @@ A premium Daraz.pk-style ecommerce concept storefront, designed & built by **UM4
 - Service strip, popular-brands strip, app-download banner
 - **Flash Sale** with live ticking countdown, discount badges and "sold" progress bars
 - Categories grid with hover-zoom tiles
-- **Just For You** grid — 32 products with real photos, PKR prices, ratings and sold counts; search, category filters, sorting, skeleton shimmer and Load More
+- **Just For You** grid — 132 products (12 in each of the 11 categories) with real photos, PKR prices, ratings and sold counts; search, category filters, sorting, skeleton shimmer and Load More
 - Product quick-view modal (backdrop blur, gallery thumbnails, seller row, delivery estimate)
 - Working cart drawer — quantities, totals, free-delivery progress bar, fly-to-cart animation, toasts, and demo promo code **UM4R10** (10% off)
 - Full checkout flow — address validation, order summary in sync, place-order processing state, success confirmation with generated order ID, cart reset
